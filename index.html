@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A bold barbershop website template for modern barbers, grooming studios, and men's hair salons." />
+  <title>Iron & Oak Barbers | Barbershop Template</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top"><span>IRON</span><span>& OAK</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Open Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#cuts">Cuts</a>
+      <a href="#barbers">Barbers</a>
+      <a href="#proof">Proof</a>
+      <a href="#book">Book</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero-shell">
+      <div class="hero-poster reveal">
+        <p class="tag">Traditional craft · modern edge</p>
+        <h1>Sharp cuts. Clean fades. No rushed chairs.</h1>
+        <div class="hero-actions">
+          <a class="btn gold" href="#book">Reserve a Chair</a>
+          <a class="btn outline" href="#cuts">See Prices</a>
+        </div>
+      </div>
+      <div class="hero-image reveal">
+        <img src="assets/images/hero.svg" alt="Barbershop chair and grooming placeholder" />
+      </div>
+      <div class="walkins reveal">
+        <strong>Walk-ins welcome</strong>
+        <span>Tue–Sat · 10AM–7PM</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Barbershop features">
+      <span>FADE</span><span>BEARD</span><span>LINEUP</span><span>HOT TOWEL</span><span>RAZOR</span><span>COLOR</span>
+    </section>
+
+    <section class="section price-board" id="cuts">
+      <aside class="price-intro reveal">
+        <p class="kicker">Service board</p>
+        <h2>Simple prices. Premium chair time.</h2>
+        <p>Built like an old-school menu board with modern mobile responsiveness.</p>
+        <div class="filters" aria-label="Price filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="cut">Cuts</button>
+          <button class="filter" type="button" data-filter="beard">Beards</button>
+          <button class="filter" type="button" data-filter="combo">Combos</button>
+        </div>
+      </aside>
+      <div class="menu-board reveal">
+        <article class="price-row" data-category="cut"><span>Classic Cut</span><em>45 min</em><strong>$38</strong></article>
+        <article class="price-row" data-category="cut"><span>Skin Fade</span><em>60 min</em><strong>$48</strong></article>
+        <article class="price-row" data-category="beard"><span>Beard Shape</span><em>30 min</em><strong>$25</strong></article>
+        <article class="price-row" data-category="combo"><span>Cut + Beard</span><em>75 min</em><strong>$65</strong></article>
+        <article class="price-row" data-category="combo"><span>Executive Groom</span><em>90 min</em><strong>$85</strong></article>
+        <article class="price-row" data-category="beard"><span>Hot Towel Shave</span><em>45 min</em><strong>$42</strong></article>
+      </div>
+    </section>
+
+    <section class="section barbers" id="barbers">
+      <div class="section-title reveal">
+        <p class="kicker">Meet the crew</p>
+        <h2>Barber profile cards with specialties and booking links.</h2>
+      </div>
+      <div class="barber-grid reveal">
+        <article><img src="assets/images/gallery-1.svg" alt="Barber profile placeholder" /><h3>Marcus</h3><p>Skin fades · beard sculpting</p></article>
+        <article><img src="assets/images/gallery-2.svg" alt="Barber profile placeholder" /><h3>Andre</h3><p>Classic cuts · razor work</p></article>
+        <article><img src="assets/images/gallery-3.svg" alt="Barber profile placeholder" /><h3>Chris</h3><p>Designs · textured cuts</p></article>
+      </div>
+    </section>
+
+    <section class="proof-panel" id="proof">
+      <div class="proof-copy reveal">
+        <p class="kicker">Shop reputation</p>
+        <h2>Built to show results fast.</h2>
+        <p>This section can be used for reviews, before/after photos, Instagram posts, or customer transformations.</p>
+      </div>
+      <div class="proof-stack reveal">
+        <img src="assets/images/gallery-4.svg" alt="Haircut result placeholder" />
+        <img src="assets/images/gallery-5.svg" alt="Barbershop detail placeholder" />
+      </div>
+      <div class="review-card reveal">
+        <strong>“Best fade I’ve had in years.”</strong>
+        <span>— Demo client review</span>
+      </div>
+    </section>
+
+    <section class="section booking" id="book">
+      <div class="booking-copy reveal">
+        <p class="kicker">Book the chair</p>
+        <h2>No waiting. Pick your barber and lock in your time.</h2>
+      </div>
+      <form class="booking-form reveal" name="barber-booking">
+        <label>Name<input type="text" name="name" placeholder="Client Name"></label>
+        <label>Phone<input type="tel" name="phone" placeholder="(555) 555-5555"></label>
+        <label>Service<select name="service"><option>Skin Fade</option><option>Classic Cut</option><option>Cut + Beard</option><option>Hot Towel Shave</option></select></label>
+        <label>Preferred Barber<select name="barber"><option>First Available</option><option>Marcus</option><option>Andre</option><option>Chris</option></select></label>
+        <button class="btn gold" type="submit">Request Booking</button>
+        <p class="form-note" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>IRON & OAK BARBERS</span>
+    <p>Replace with your shop address, phone number, booking link, and social media.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
